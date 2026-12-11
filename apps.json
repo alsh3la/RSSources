@@ -9,10 +9,10 @@
       "iconURL": "https://github.com/alsh3la/Grim/blob/main/Grim-appstore-1024@1x.png?raw=true",
       "versions": [
         {
-          "version": "5.0",
-          "buildVersion": "1",
+          "version": "5.2",
+          "buildVersion": "2",
           "date": "2026-10-29T05:32:16Z",
-          "downloadURL": "https://github.com/alsh3la/Grim/releases/download/v5.0/Grim-5.0.ipa",
+          "downloadURL": "https://github.com/alsh3la/Grim/releases/download/5.1/Grim-5.2-unsigned.ipa",
           "size": 41000000
         }
       ],
